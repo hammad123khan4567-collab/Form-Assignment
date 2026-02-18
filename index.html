@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms website</title>
+ </head>
+ <body>
+
+    <h1 style="text-align: center;">Student Registration Form</h1>
+    <form action="#"> 
+   Roll no:<input size="30" type="text" name="roll"> <br> <br>
+    Student name :<input type="text" placeholder="First Name"> – <input type="text"  placeholder="last name">  <br> <br>
+    Father Name :<input type="text" name="father"> <br> <br>
+    
+    Date of Birth: <input type="date" max="<?= date('Y-m-d') ?>"> <br> <br>
+
+    Mobile no:<input size="1 " type="text" placeholder="+92"> - <input size="" type="text" name="num"> <br> <br>
+   Email id:<input type="text" name="email"> <br> <br>
+   Passward :<input type="text" name="pass"> <br> <br>
+   Gender:<input type="radio" name="gender" value=""> Male<input type="radio" name="gender" value=""> Female <br> <br>
+    
+   Department: <input type="checkbox" value=""> CES 
+                <input type="checkbox" value=""> IT
+                <input type="checkbox" value=""> ECE
+                <input type="checkbox" value=""> Civil
+                <input type="checkbox" value=""> Mech <br> <br>
+
+      Course: <input size="60" type="text" name="course"> <br> <br>
+      Student Photo:<input type="file" name="" id="">  <br> <br>
+      City:<input type="text" name="city"> <br> <br>
+      Adress:  <textarea></textarea> <br> <br>
+
+           <button> Rigister</button> 
+    </form>
+ </body>
+ </html>
